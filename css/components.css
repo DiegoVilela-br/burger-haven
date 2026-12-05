@@ -410,3 +410,11 @@
     color: var(--color-text-secondary);
     font-style: normal;
 }
+
+/* ---------- Status aberto/fechado ---------- */
+.status { display: inline-flex; align-items: center; gap: var(--spacing-2); margin-top: var(--spacing-3); font-weight: 600; }
+.status::before { content: ''; width: 10px; height: 10px; border-radius: 50%; background: var(--color-gray); }
+.status.aberto { color: var(--color-success); }
+.status.aberto::before { background: var(--color-success); }
+.status.fechado { color: var(--color-error); }
+.status.fechado::before { background: var(--color-error); }
