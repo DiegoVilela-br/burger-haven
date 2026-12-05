@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <title>Burger Haven — O Paraíso do Hambúrguer</title>
+  <meta name="description" content="Hambúrgueres artesanais com ingredientes premium. Faça seu pedido pelo WhatsApp.">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Bungee&family=Oswald:wght@600&family=Poppins:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body>
+  <header class="navbar">
+    <a class="logo" href="index.html" aria-label="Burger Shop — página inicial"><img src="assets/images/logo.jpg"
+        alt="Burger Shop"></a>
+    <nav aria-label="Principal">
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html" class="active" aria-current="page">Início</a></li>
+        <li><a href="cardapio.html">Cardápio</a></li>
+        <li><a href="#">Sobre</a></li>
+        <li><a href="#">Loja</a></li>
+      </ul>
+    </nav>
+    <div class="navbar-actions">
+      <button class="icon-btn" aria-label="Pesquisar"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+          stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <circle cx="11" cy="11" r="7" />
+          <path d="M21 21l-4.3-4.3" />
+        </svg></button>
+      <button class="icon-btn" aria-label="Perfil"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+          stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <circle cx="12" cy="8" r="4" />
+          <path d="M4 21c0-4 4-6 8-6s8 2 8 6" />
+        </svg></button>
+      <button class="icon-btn" aria-label="Carrinho"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+          stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="9" cy="20" r="1.5" />
+          <circle cx="18" cy="20" r="1.5" />
+          <path d="M2 3h3l2.7 12.4a1 1 0 0 0 1 .8h8.6a1 1 0 0 0 1-.8L20 7H6" />
+        </svg></button>
+      <button class="icon-btn menu-toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav-links"><svg
+          width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+          stroke-linecap="round" aria-hidden="true">
+          <path d="M3 6h18M3 12h18M3 18h18" />
+        </svg></button>
+    </div>
+  </header>
+  <main class="hero">
+    <section class="hero-content">
+      <h1>O Paraíso do Hambúrguer</h1>
+      <p class="hero-description">Bem-vindo ao nosso paraíso dos hambúrgueres, onde cada mordida é uma viagem rumo à
+        perfeição do sabor! Desfrute de uma sinfonia de ingredientes premium, hambúrgueres artesanais e molhos de dar
+        água na boca.</p>
+      <div class="hero-buttons">
+        <a class="btn btn-primary" href="cardapio.html">Peça Agora</a>
+        <a class="btn btn-secondary" href="cardapio.html">Ver Cardápio</a>
+      </div>
+      <div class="product-thumbnails" aria-label="Escolha um hambúrguer">
+        <button class="thumb" data-large="assets/images/burger-inferno-large.jpg"
+          data-alt="Hambúrguer com bacon e cebola caramelizada diante de chamas" aria-label="Burger Inferno"><img
+            src="assets/images/burger-inferno-thumb.jpg" alt=""></button>
+        <button class="thumb" data-large="assets/images/burger-classico-large.jpg"
+          data-alt="Hambúrguer clássico com cheddar, alface e tomate" aria-label="Clássico Cheddar"><img
+            src="assets/images/burger-classico-thumb.jpg" alt=""></button>
+        <button class="thumb active" data-large="assets/images/burger-haven-large.jpg"
+          data-alt="Hambúrguer desmontado no ar com molho de queijo escorrendo" aria-label="Burger Haven"><img
+            src="assets/images/burger-haven-thumb.jpg" alt=""></button>
+        <button class="thumb" data-large="assets/images/burger-duplo-large.jpg"
+          data-alt="Hambúrguer duplo com cheddar e bacon ao lado de tomates" aria-label="Duplo Bacon"><img
+            src="assets/images/burger-duplo-thumb.jpg" alt=""></button>
+      </div>
+    </section>
+    <section class="hero-visual">
+      <img id="hero-image" src="assets/images/burger-haven-large.jpg"
+        alt="Hambúrguer desmontado no ar com molho de queijo escorrendo">
+      <div class="favorite">
+        <button class="icon-btn" aria-label="Favoritar"><svg width="44" height="44" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 21s-8-5.2-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 5.8-8 11-8 11z" />
+          </svg></button>
+        <span class="badge">42</span>
+      </div>
+    </section>
+  </main>
+  <section class="info container" aria-labelledby="info-titulo">
+    <h2 id="info-titulo">Horário e localização</h2>
+
+    <div class="info-grid">
+      <article class="info-card">
+        <h3>Horário</h3>
+        <ul>
+          <li>Segunda a quinta: 18h às 23h</li>
+          <li>Sexta a domingo: 18h às 00h</li>
+        </ul>
+      </article>
+
+      <article class="info-card">
+        <h3>Endereço</h3>
+        <address>[Rua Exemplo, 123 — Cidade, UF]</address>
+      </article>
+
+      <article class="info-card">
+        <h3>Contato</h3>
+        <p>WhatsApp: [(11) 90000-0000]</p>
+      </article>
+    </div>
+  </section>
+  <script src="js/navigation.js"></script>
+  <script src="js/main.js"></script>
+</body>
+
+</html>

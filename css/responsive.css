@@ -1,0 +1,78 @@
+/* responsive.css — ajustes para telas maiores (abordagem "mobile first":
+   o CSS base já serve o celular; aqui só acrescentamos o que muda em telas maiores) */
+
+/* Tablet: 768px ou mais */
+@media (min-width: 768px) {
+  h1 {
+    font-size: 46px;
+  }
+
+  .navbar {
+    padding: var(--spacing-5) var(--spacing-8);
+  }
+
+  .hero {
+    grid-template-columns: 50% 50%;
+  }
+
+  .hero-content {
+    padding: var(--spacing-8);
+    justify-content: center;
+  }
+
+  .container {
+    padding-inline: var(--spacing-8);
+  }
+}
+
+  .info-grid { grid-template-columns: repeat(3, 1fr); }
+
+/* Desktop: 1024px ou mais */
+@media (min-width: 1024px) {
+  h1 {
+    font-size: 64px;
+  }
+
+  .navbar {
+    padding: var(--spacing-6) var(--spacing-16);
+  }
+
+  .menu-toggle {
+    display: none;
+  }
+
+  .nav-links {
+    display: flex;
+    position: static;
+    flex-direction: row;
+    gap: 36px;
+    padding: 0;
+    background: transparent;
+  }
+
+  .hero {
+    grid-template-columns: 55% 45%;
+    min-height: 700px;
+  }
+
+  .hero-content {
+    padding: var(--spacing-8) var(--spacing-16);
+  }
+
+  .container {
+    padding-inline: var(--spacing-16);
+  }
+
+  .menu-layout {
+    flex-direction: row;
+    align-items: flex-start;
+  }
+
+  .menu-grid {
+    flex: 1;
+  }
+
+  .cart {
+    flex: 0 0 340px;
+  }
+}

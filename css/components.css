@@ -1,0 +1,412 @@
+/* components.css — peças reutilizáveis: navbar, botões, cards, abas, carrinho */
+
+/* ---------- Navbar (mobile primeiro: menu escondido) ---------- */
+.navbar {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: var(--spacing-4) var(--spacing-5);
+}
+
+.logo img {
+    width: 72px;
+    height: 72px;
+    mix-blend-mode: lighten;
+}
+
+/* "lighten" esconde o fundo preto da imagem */
+.nav-links {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    z-index: 10;
+    flex-direction: column;
+    gap: var(--spacing-4);
+    padding: var(--spacing-6) var(--spacing-5);
+    background: var(--color-bg-secondary);
+}
+
+.nav-links.open {
+    display: flex;
+}
+
+.nav-links a {
+    font-weight: 500;
+    transition: color 0.2s ease;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: var(--color-primary);
+}
+
+.navbar-actions {
+    display: flex;
+    align-items: center;
+}
+
+.icon-btn {
+    width: 44px;
+    height: 44px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: none;
+    border: 0;
+    color: var(--color-white);
+}
+
+/* ---------- Botões ---------- */
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 48px;
+    padding: 14px 36px;
+    border: 0;
+    border-radius: var(--radius-md);
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+    text-align: center;
+    transition: 0.25s ease;
+}
+
+.btn-primary {
+    background: var(--color-button);
+    color: var(--color-white);
+    box-shadow: var(--shadow-button);
+}
+
+.btn-primary:hover {
+    background: var(--color-button-hover);
+}
+
+.btn-primary[aria-disabled="true"] {
+    background: var(--color-disabled);
+    box-shadow: none;
+    cursor: not-allowed;
+}
+
+.btn-secondary {
+    background: transparent;
+    color: var(--color-primary);
+    padding-inline: 20px;
+}
+
+.btn-secondary:hover {
+    color: var(--color-primary-hover);
+}
+
+/* ---------- Hero (página inicial) ---------- */
+.hero {
+    display: grid;
+    grid-template-columns: 1fr;
+}
+
+.hero-content {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-6);
+    padding: var(--spacing-8) var(--spacing-5);
+}
+
+.hero-description {
+    max-width: 480px;
+}
+
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--spacing-4);
+}
+
+.hero-visual {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 350px;
+}
+
+.hero-visual img {
+    width: 82%;
+    max-height: 620px;
+    object-fit: contain;
+    -webkit-mask-image: radial-gradient(ellipse at center, #000 62%, transparent 100%);
+    mask-image: radial-gradient(ellipse at center, #000 62%, transparent 100%);
+}
+
+.favorite {
+    position: absolute;
+    right: var(--spacing-6);
+    bottom: var(--spacing-8);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--spacing-1);
+}
+
+.badge {
+    display: inline-flex;
+    padding: 4px 10px;
+    border-radius: var(--radius-full);
+    background: var(--color-primary);
+    color: var(--color-bg);
+    font-size: 12px;
+    font-weight: 600;
+}
+
+/* ---------- Miniaturas ---------- */
+.product-thumbnails {
+    display: flex;
+    gap: var(--spacing-3);
+    overflow-x: auto;
+}
+
+.thumb {
+    flex: none;
+    width: 84px;
+    height: 84px;
+    padding: 0;
+    overflow: hidden;
+    background: var(--color-surface);
+    border: 1px solid var(--color-gray);
+    border-radius: var(--radius-md);
+    transition: 0.25s ease;
+}
+
+.thumb img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.thumb:hover {
+    border-color: var(--color-primary);
+    transform: translateY(-3px);
+}
+
+.thumb.active {
+    border: 2px solid var(--color-primary);
+}
+
+/* ---------- Cardápio ---------- */
+.menu-page>p {
+    margin-top: var(--spacing-3);
+    font-size: 16px;
+    color: var(--color-text-secondary);
+}
+
+.tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--spacing-3);
+    margin: var(--spacing-8) 0;
+}
+
+.tab {
+    min-height: 44px;
+    padding: 10px 20px;
+    background: transparent;
+    border: 1px solid var(--color-gray);
+    border-radius: var(--radius-full);
+    font-weight: 500;
+    transition: 0.25s ease;
+}
+
+.tab:hover {
+    border-color: var(--color-primary);
+}
+
+.tab.active {
+    background: var(--color-button);
+    border-color: var(--color-button);
+    color: var(--color-white);
+}
+
+.menu-layout {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-8);
+}
+
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    gap: var(--spacing-6);
+}
+
+.product-card {
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    transition: 0.25s ease;
+}
+
+.product-card:hover {
+    border-color: var(--color-primary);
+    transform: translateY(-3px);
+}
+
+.product-card img,
+.product-placeholder {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+}
+
+.product-placeholder {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--color-bg-secondary);
+    color: var(--color-gray);
+    font: 22px var(--font-heading);
+}
+
+.product-info {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    gap: var(--spacing-2);
+    padding: var(--spacing-4);
+}
+
+.product-info p {
+    flex: 1;
+    color: var(--color-text-secondary);
+}
+
+.product-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--spacing-3);
+    margin-top: var(--spacing-2);
+}
+
+.price {
+    font-size: 18px;
+    font-weight: 600;
+    color: var(--color-primary);
+}
+
+.qty {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-2);
+}
+
+.qty span {
+    min-width: 20px;
+    text-align: center;
+    font-weight: 600;
+}
+
+.qty-btn {
+    width: 44px;
+    height: 44px;
+    background: transparent;
+    border: 1px solid var(--color-gray);
+    border-radius: var(--radius-md);
+    font-size: 20px;
+    transition: 0.25s ease;
+}
+
+.qty-btn:hover {
+    border-color: var(--color-primary);
+    color: var(--color-primary);
+}
+
+/* ---------- Carrinho ---------- */
+.cart {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-4);
+    padding: var(--spacing-6);
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-card);
+}
+
+.cart h2 {
+    font-family: var(--font-heading);
+    font-weight: 400;
+}
+
+.cart-empty,
+.cart-note {
+    color: var(--color-text-secondary);
+}
+
+.cart-note {
+    font-size: 12px;
+    line-height: 1.4;
+}
+
+.cart-list {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-3);
+}
+
+.cart-list li {
+    display: flex;
+    justify-content: space-between;
+    gap: var(--spacing-3);
+}
+
+.cart-total {
+    display: flex;
+    justify-content: space-between;
+    padding-top: var(--spacing-4);
+    border-top: 1px solid var(--color-border);
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.cart-total strong {
+    color: var(--color-primary);
+}
+
+[hidden] {
+    display: none !important;
+}
+
+/* ---------- Informações (horário, endereço, contato) ---------- */
+.info-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--spacing-6);
+    margin-top: var(--spacing-6);
+}
+
+.info-card {
+    padding: var(--spacing-6);
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+}
+
+.info-card h3 {
+    margin-bottom: var(--spacing-3);
+    font-family: var(--font-subheading);
+    font-size: 22px;
+    color: var(--color-primary);
+}
+
+.info-card li,
+.info-card address,
+.info-card p {
+    color: var(--color-text-secondary);
+    font-style: normal;
+}

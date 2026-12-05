@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <title>Cardápio — Burger Haven</title>
+  <meta name="description" content="Monte seu pedido e envie direto pelo WhatsApp.">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Bungee&family=Oswald:wght@600&family=Poppins:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body>
+  <header class="navbar">
+    <a class="logo" href="index.html" aria-label="Burger Shop — página inicial"><img src="assets/images/logo.jpg"
+        alt="Burger Shop"></a>
+    <nav aria-label="Principal">
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">Início</a></li>
+        <li><a href="cardapio.html" class="active" aria-current="page">Cardápio</a></li>
+        <li><a href="#">Sobre</a></li>
+        <li><a href="#">Loja</a></li>
+      </ul>
+    </nav>
+    <div class="navbar-actions">
+      <button class="icon-btn" aria-label="Pesquisar"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+          stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <circle cx="11" cy="11" r="7" />
+          <path d="M21 21l-4.3-4.3" />
+        </svg></button>
+      <button class="icon-btn" aria-label="Perfil"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+          stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <circle cx="12" cy="8" r="4" />
+          <path d="M4 21c0-4 4-6 8-6s8 2 8 6" />
+        </svg></button>
+      <button class="icon-btn" aria-label="Carrinho"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+          stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="9" cy="20" r="1.5" />
+          <circle cx="18" cy="20" r="1.5" />
+          <path d="M2 3h3l2.7 12.4a1 1 0 0 0 1 .8h8.6a1 1 0 0 0 1-.8L20 7H6" />
+        </svg></button>
+      <button class="icon-btn menu-toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav-links"><svg
+          width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+          stroke-linecap="round" aria-hidden="true">
+          <path d="M3 6h18M3 12h18M3 18h18" />
+        </svg></button>
+    </div>
+  </header>
+  <main class="container menu-page">
+    <h1>Nosso Cardápio</h1>
+    <p>Escolha seus itens e envie o pedido direto pelo WhatsApp.</p>
+    <div class="tabs" id="tabs" role="group" aria-label="Categorias"></div>
+    <div class="menu-layout">
+      <section class="menu-grid" id="menu-grid" aria-label="Itens do cardápio"></section>
+      <aside class="cart" aria-label="Seu pedido">
+        <h2>Seu pedido</h2>
+        <p class="cart-empty" id="cart-empty">Seu pedido está vazio. Adicione um item do cardápio para começar.</p>
+        <ul class="cart-list" id="cart-list"></ul>
+        <div class="cart-total" id="cart-total" hidden><span>Total</span><strong id="total-value"></strong></div>
+        <a class="btn btn-primary" id="whatsapp-btn" target="_blank" rel="noopener" aria-disabled="true">Enviar pedido
+          pelo WhatsApp</a>
+        <p class="cart-note">Endereço e forma de pagamento são combinados no WhatsApp. Itens e preços de demonstração.
+        </p>
+      </aside>
+    </div>
+  </main>
+  <script src="js/navigation.js"></script>
+  <script src="js/products.js"></script>
+</body>
+
+</html>

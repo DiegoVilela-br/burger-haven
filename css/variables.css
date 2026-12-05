@@ -1,0 +1,39 @@
+/* variables.css — tokens do design system (cores, fontes, espaços).
+   Mude um valor aqui e o site inteiro muda. */
+:root {
+  --color-primary: #DF7827;
+  --color-primary-hover: #F28A32;
+  /* Laranja mais escuro para fundo de botão: o branco sobre #DF7827 não passa no contraste WCAG AA */
+  --color-button: #B85A12;
+  --color-button-hover: #D06A1C;
+  --color-bg: #08090E;
+  --color-bg-secondary: #10111A;
+  --color-surface: #191A24;
+  --color-white: #FFFFFF;
+  --color-text: #F1F1F1;
+  --color-text-secondary: #B8B8BD;
+  --color-gray: #777780;
+  --color-border: #292A33;
+  --color-disabled: #55555D;
+  --color-focus: #F5A15A;
+
+  --font-heading: 'Bungee', sans-serif;
+  --font-subheading: 'Oswald', sans-serif;
+  --font-body: 'Poppins', sans-serif;
+
+  --spacing-1: 4px;
+  --spacing-2: 8px;
+  --spacing-3: 12px;
+  --spacing-4: 16px;
+  --spacing-5: 20px;
+  --spacing-6: 24px;
+  --spacing-8: 32px;
+  --spacing-12: 48px;
+  --spacing-16: 64px;
+
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-full: 999px;
+  --shadow-button: 0 4px 16px rgba(223, 120, 39, 0.2);
+  --shadow-card: 0 8px 24px rgba(0, 0, 0, 0.35);
+}
