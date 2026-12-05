@@ -17,7 +17,27 @@ const categorias = ['Todos', 'Burgers', 'Acompanhamentos', 'Bebidas'];
 
 // Estado da página: o que está selecionado agora
 let categoriaAtual = 'Todos';
-const carrinho = {}; // { idDoProduto: quantidade }
+// ----- Carrinho salvo no navegador (localStorage) -----
+const CHAVE_CARRINHO = 'burger-haven:carrinho';
+
+function carregarCarrinho() {
+  try {
+    const salvo = localStorage.getItem(CHAVE_CARRINHO);
+    return salvo ? JSON.parse(salvo) : {};
+  } catch (erro) {
+    return {}; // texto corrompido ou storage bloqueado: começa vazio
+  }
+}
+
+function salvarCarrinho() {
+  try {
+    localStorage.setItem(CHAVE_CARRINHO, JSON.stringify(carrinho));
+  } catch (erro) {
+    // sem espaço ou bloqueado: o site continua funcionando, só não salva
+  }
+}
+
+const carrinho = carregarCarrinho(); // { idDoProduto: quantidade }
 
 const formatarPreco = (centavos) =>
   (centavos / 100).toLocaleString('pt-BR', { style: 'currency', currency: 'BRL' });
@@ -91,6 +111,7 @@ document.getElementById('menu-grid').addEventListener('click', (e) => {
   if (!botao) return;
   const id = botao.dataset.id;
   carrinho[id] = Math.max(0, (carrinho[id] || 0) + Number(botao.dataset.delta));
+  salvarCarrinho();
   renderProdutos();
   renderCarrinho();
 });
