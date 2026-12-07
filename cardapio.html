@@ -2,9 +2,9 @@
 <html lang="pt-BR">
 
 <head>
+  <meta charset="utf-8">
   <title>Cardápio — Burger Haven</title>
   <meta name="description" content="Monte seu pedido e envie direto pelo WhatsApp.">
-  <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#08090E">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🍔%3C/text%3E%3C/svg%3E">
@@ -22,8 +22,7 @@
 
 <body>
   <header class="navbar">
-    <a class="logo" href="index.html" aria-label="Burger Shop — página inicial"><img src="assets/images/logo.jpg"
-        alt="Burger Shop"></a>
+    <a class="logo" href="index.html" aria-label="Burger Shop — página inicial"><img src="assets/images/logo.jpg" alt="Burger Shop" width="256" height="256"></a>
     <nav aria-label="Principal">
       <ul class="nav-links" id="nav-links">
         <li><a href="index.html">Início</a></li>
@@ -56,7 +55,8 @@
         </svg></button>
     </div>
   </header>
-  <main class="container menu-page">
+  
+  <main class="container menu-page" id="conteudo">
     <h1>Nosso Cardápio</h1>
     <p>Escolha seus itens e envie o pedido direto pelo WhatsApp.</p>
     <div class="tabs" id="tabs" role="group" aria-label="Categorias"></div>
@@ -77,5 +77,6 @@
   <script src="js/navigation.js"></script>
   <script src="js/products.js"></script>
 </body>
+<a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
 
 </html>
