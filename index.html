@@ -6,9 +6,17 @@
   <meta name="description" content="Hambúrgueres artesanais com ingredientes premium. Faça seu pedido pelo WhatsApp.">
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="stylesheet"
-    href="https://fonts.googleapis.com/css2?family=Bungee&family=Oswald:wght@600&family=Poppins:wght@400;500;600&display=swap">
+  <meta name="theme-color" content="#08090E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🍔%3C/text%3E%3C/svg%3E">
+<meta property="og:title" content="Burger Haven — O Paraíso do Hambúrguer">
+<meta property="og:description" content="Hambúrgueres artesanais. Monte o pedido e envie pelo WhatsApp.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://diegovilela-br.github.io/burger-haven/assets/images/burger-haven-large.jpg">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bungee&family=Oswald:wght@600&family=Poppins:wght@400;500;600&display=swap">
+
   <link rel="stylesheet" href="css/variables.css">
   <link rel="stylesheet" href="css/reset.css">
   <link rel="stylesheet" href="css/global.css">
@@ -18,8 +26,7 @@
 
 <body>
   <header class="navbar">
-    <a class="logo" href="index.html" aria-label="Burger Shop — página inicial"><img src="assets/images/logo.jpg"
-        alt="Burger Shop"></a>
+    <a class="logo" href="index.html" aria-label="Burger Shop — página inicial"><img src="assets/images/logo.jpg" alt="Burger Shop" width="256" height="256"></a>
     <nav aria-label="Principal">
       <ul class="nav-links" id="nav-links">
         <li><a href="index.html" class="active" aria-current="page">Início</a></li>
@@ -52,7 +59,8 @@
         </svg></button>
     </div>
   </header>
-  <main class="hero">
+  <main class="hero" id="conteudo">
+    <main class="container menu-page" id="conteudo"></main>
     <section class="hero-content">
       <h1>O Paraíso do Hambúrguer</h1>
       <p class="hero-description">Bem-vindo ao nosso paraíso dos hambúrgueres, onde cada mordida é uma viagem rumo à
@@ -78,8 +86,7 @@
       </div>
     </section>
     <section class="hero-visual">
-      <img id="hero-image" src="assets/images/burger-haven-large.jpg"
-        alt="Hambúrguer desmontado no ar com molho de queijo escorrendo">
+      <img id="hero-image" src="assets/images/burger-haven-large.jpg" alt="..." width="900" height="1125" fetchpriority="high">
       <div class="favorite">
         <button class="icon-btn" aria-label="Favoritar"><svg width="44" height="44" viewBox="0 0 24 24" fill="none"
             stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true">
@@ -155,5 +162,6 @@
   <script src="js/avaliacoes.js"></script>
   <script src="js/contato.js"></script>
 </body>
+<a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
 
 </html>

@@ -55,7 +55,7 @@ function renderProdutos() {
     .map((p) => `
       <article class="product-card">
         ${p.imagem
-        ? `<img src="${p.imagem}" alt="${p.alt}" loading="lazy">`
+        ? `<img src="${p.imagem}" alt="${p.alt}" width="400" height="400" loading="lazy">`
         : `<div class="product-placeholder">${p.categoria}</div>`}
         <div class="product-info">
           <h2>${p.nome}</h2>
