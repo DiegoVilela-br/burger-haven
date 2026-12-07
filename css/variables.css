@@ -16,8 +16,9 @@
   --color-border: #292A33;
   --color-disabled: #55555D;
   --color-focus: #F5A15A;
-    --color-success: #65A85A;
+  --color-success: #65A85A;
   --color-error: #E04444;
+  --color-yellow: #F2B34B;
 
   --font-heading: 'Bungee', sans-serif;
   --font-subheading: 'Oswald', sans-serif;

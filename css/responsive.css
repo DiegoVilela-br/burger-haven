@@ -25,7 +25,9 @@
   }
 }
 
-  .info-grid { grid-template-columns: repeat(3, 1fr); }
+.info-grid {
+  grid-template-columns: repeat(3, 1fr);
+}
 
 /* Desktop: 1024px ou mais */
 @media (min-width: 1024px) {
@@ -74,5 +76,9 @@
 
   .cart {
     flex: 0 0 340px;
+
+    .reviews-grid {
+      grid-template-columns: repeat(3, 1fr);
+    }
   }
 }
