@@ -10,8 +10,8 @@ const produtos = [
   { id: 'classico', categoria: 'Burgers', nome: 'Clássico Cheddar', descricao: 'Blend bovino 160g, cheddar derretido, alface e tomate.', preco: 3290, imagem: 'assets/images/burger-classico-thumb.jpg', alt: 'Hambúrguer clássico com cheddar, alface e tomate' },
   { id: 'haven', categoria: 'Burgers', nome: 'Burger Haven', descricao: 'Blend bovino 160g, cheddar, alface, tomate e o molho da casa.', preco: 3690, imagem: 'assets/images/burger-haven-thumb.jpg', alt: 'Hambúrguer desmontado no ar com molho de queijo escorrendo' },
   { id: 'duplo', categoria: 'Burgers', nome: 'Duplo Bacon', descricao: 'Dois blends de 160g, cheddar em dobro e bacon crocante.', preco: 4490, imagem: 'assets/images/burger-duplo-thumb.jpg', alt: 'Hambúrguer duplo com cheddar e bacon ao lado de tomates' },
-  { id: 'batata', categoria: 'Acompanhamentos', nome: 'Batata Frita', descricao: 'Porção crocante com sal e páprica.', preco: 1890, imagem: '', alt: '' },
-  { id: 'refri', categoria: 'Bebidas', nome: 'Refrigerante Lata', descricao: '350 ml, gelado.', preco: 700, imagem: '', alt: '' },
+  { id: 'batata', categoria: 'Acompanhamentos', nome: 'Batata Frita', descricao: 'Porção crocante com sal e páprica.', preco: 1890, imagem: 'assets/images/batata-frita-thumb.jpg', alt: 'Porção de batatas fritas douradas com páprica em cestinha preta'},
+  { id: 'refri', categoria: 'Bebidas', nome: 'Refrigerante Lata', descricao: '350 ml, gelado.', preco: 700, imagem: 'assets/images/refrigerante-lata-thumb.jpg', alt: 'Lata de refrigerante gelada com gotas de condensação ao lado de copo com gelo'},
 ];
 const categorias = ['Todos', 'Burgers', 'Acompanhamentos', 'Bebidas'];
 
