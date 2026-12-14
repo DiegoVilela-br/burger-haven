@@ -10,3 +10,22 @@ thumbs.forEach((thumb) => {
     thumb.classList.add('active');
   });
 });
+
+// Botão Favoritar: alterna o coração, atualiza a contagem e lembra a escolha
+const favoriteBtn = document.getElementById('favorite-btn');
+const favoriteCount = document.getElementById('favorite-count');
+const BASE_COUNT = 42;
+
+function renderFavorite(favorited) {
+  favoriteBtn.setAttribute('aria-pressed', String(favorited));
+  favoriteCount.textContent = BASE_COUNT + (favorited ? 1 : 0);
+}
+
+let favorited = localStorage.getItem('burger-haven:favorito') === 'sim';
+renderFavorite(favorited);
+
+favoriteBtn.addEventListener('click', () => {
+  favorited = !favorited;
+  localStorage.setItem('burger-haven:favorito', favorited ? 'sim' : 'nao');
+  renderFavorite(favorited);
+});

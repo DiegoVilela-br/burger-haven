@@ -160,6 +160,14 @@
     font-size: 12px;
     font-weight: 600;
 }
+/* Coração favoritado: vermelho e preenchido*/
+#favorite-btn[aria-pressed="true"]{
+    color: var(--color-error);
+}
+
+#favorite-btn[aria-pressed="true"] svg{
+    fill: currentColor;
+}
 
 /* ---------- Miniaturas ---------- */
 .product-thumbnails {
