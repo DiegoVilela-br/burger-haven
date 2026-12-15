@@ -20,9 +20,19 @@ function estaAberto(agora) {
 
 function atualizarStatus() {
   const elemento = document.getElementById('status-aberto');
-  const aberto = estaAberto(new Date());
+  const agora = new Date();
+  const hoje = horarios[agora.getDay()];
+  const aberto = estaAberto(agora);
 
-  elemento.textContent = aberto ? 'Aberto agora' : 'Fechado no momento';
+  if (aberto) {
+    elemento.textContent = 'Aberto agora';
+  } else if (agora.getHours() < hoje.abre) {
+    elemento.textContent = `Fechado no momento · abre hoje às ${hoje.abre}h`;
+  } else {
+    const amanha = horarios[(agora.getDay() + 1) % 7];
+    elemento.textContent = `Fechado no momento · abre amanhã às ${amanha.abre}h`;
+  }
+
   elemento.classList.toggle('aberto', aberto);
   elemento.classList.toggle('fechado', !aberto);
 }
