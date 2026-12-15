@@ -7,15 +7,17 @@
   <meta name="description" content="Hambúrgueres artesanais com ingredientes premium. Faça seu pedido pelo WhatsApp.">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#08090E">
-<link rel="icon" type="image/jpeg" href="assets/images/favicon.jpg">
-<meta property="og:title" content="Burger Haven — O Paraíso do Hambúrguer">
-<meta property="og:description" content="Hambúrgueres artesanais. Monte o pedido e envie pelo WhatsApp.">
-<meta property="og:type" content="website">
-<meta property="og:image" content="https://diegovilela-br.github.io/burger-haven/assets/images/burger-haven-large.jpg">
+  <link rel="icon" type="image/jpeg" href="assets/images/favicon.jpg">
+  <meta property="og:title" content="Burger Haven — O Paraíso do Hambúrguer">
+  <meta property="og:description" content="Hambúrgueres artesanais. Monte o pedido e envie pelo WhatsApp.">
+  <meta property="og:type" content="website">
+  <meta property="og:image"
+    content="https://diegovilela-br.github.io/burger-haven/assets/images/burger-haven-large.jpg">
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bungee&family=Oswald:wght@600&family=Poppins:wght@400;500;600&display=swap">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Bungee&family=Oswald:wght@600&family=Poppins:wght@400;500;600&display=swap">
 
   <link rel="stylesheet" href="css/variables.css">
   <link rel="stylesheet" href="css/reset.css">
@@ -27,7 +29,8 @@
 <body>
   <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
   <header class="navbar">
-    <a class="logo" href="index.html" aria-label="Burger Haven — página inicial"><img src="assets/images/logo.jpg" alt="Burger Haven" width="256" height="256"></a>
+    <a class="logo" href="index.html" aria-label="Burger Haven — página inicial"><img src="assets/images/logo.jpg"
+        alt="Burger Haven" width="256" height="256"></a>
     <nav aria-label="Principal">
       <ul class="nav-links" id="nav-links">
         <li><a href="index.html" class="active" aria-current="page">Início</a></li>
@@ -37,8 +40,9 @@
       </ul>
     </nav>
     <div class="navbar-actions">
-      <a class="icon-btn" href="cardapio.html" aria-label="Ver cardápio e fazer pedido"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"
-          stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <a class="icon-btn" href="cardapio.html" aria-label="Ver cardápio e fazer pedido"><svg width="20" height="20"
+          viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+          stroke-linejoin="round" aria-hidden="true">
           <circle cx="9" cy="20" r="1.5" />
           <circle cx="18" cy="20" r="1.5" />
           <path d="M2 3h3l2.7 12.4a1 1 0 0 0 1 .8h8.6a1 1 0 0 0 1-.8L20 7H6" />
@@ -76,10 +80,16 @@
       </div>
     </section>
     <section class="hero-visual">
-      <img id="hero-image" src="assets/images/burger-haven-large.jpg" alt="Hambúrguer desmontado no ar com molho de queijo escorrendo" width="900" height="1125" fetchpriority="high">
+      <img id="hero-image" src="assets/images/burger-haven-large.jpg"
+        alt="Hambúrguer desmontado no ar com molho de queijo escorrendo" width="900" height="1125" fetchpriority="high">
+      <p class="hero-caption">
+        <strong id="hero-nome">Burger Haven</strong>
+        <span id="hero-preco">R$ 36,90</span>
+      </p>
       <div class="favorite">
-        <button class="icon-btn" id="favorite-btn" aria-label="Favoritar" aria-pressed="false"><svg width="44" height="44" viewBox="0 0 24 24" fill="none"
-            stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true">
+        <button class="icon-btn" id="favorite-btn" aria-label="Favoritar" aria-pressed="false"><svg width="44"
+            height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"
+            aria-hidden="true">
             <path d="M12 21s-8-5.2-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 5.8-8 11-8 11z" />
           </svg></button>
         <span class="badge" id="favorite-count">42</span>
@@ -101,7 +111,7 @@
 
       <article class="info-card">
         <h3>Endereço</h3>
-       <address>Rua das Palmeiras, 123 — Centro, São Paulo, SP</address>
+        <address>Rua das Palmeiras, 123 — Centro, São Paulo, SP</address>
       </article>
 
       <article class="info-card">
@@ -112,39 +122,41 @@
   </section>
 
   <section class="reviews container" aria-labelledby="avaliacoes-titulo">
-  <h2 id="avaliacoes-titulo">O que dizem nossos clientes</h2>
-  <p class="reviews-summary" id="reviews-summary"></p>
-  <div class="reviews-grid" id="reviews-grid"></div>
-  <p class="reviews-note">Avaliações ilustrativas de um site de demonstração.</p>
-</section>
+    <h2 id="avaliacoes-titulo">O que dizem nossos clientes</h2>
+    <p class="reviews-summary" id="reviews-summary"></p>
+    <div class="reviews-grid" id="reviews-grid"></div>
+    <p class="reviews-note">Avaliações ilustrativas de um site de demonstração.</p>
+  </section>
 
-<section class="contact container" id="contato" aria-labelledby="contato-titulo">
-  <h2 id="contato-titulo">Fale com a gente</h2>
-  <p>Dúvidas, encomendas ou eventos? Envie uma mensagem e respondemos pelo WhatsApp.</p>
+  <section class="contact container" id="contato" aria-labelledby="contato-titulo">
+    <h2 id="contato-titulo">Fale com a gente</h2>
+    <p>Dúvidas, encomendas ou eventos? Envie uma mensagem e respondemos pelo WhatsApp.</p>
 
-  <form class="form" id="contact-form" novalidate>
-    <div class="field">
-      <label for="nome">Nome</label>
-      <input id="nome" name="nome" type="text" autocomplete="name" required aria-describedby="nome-erro">
-      <p class="field-error" id="nome-erro"></p>
-    </div>
+    <form class="form" id="contact-form" novalidate>
+      <div class="field">
+        <label for="nome">Nome</label>
+        <input id="nome" name="nome" type="text" autocomplete="name" required aria-describedby="nome-erro">
+        <p class="field-error" id="nome-erro"></p>
+      </div>
 
-    <div class="field">
-      <label for="telefone">Telefone com DDD</label>
-      <input id="telefone" name="telefone" type="tel" inputmode="tel" autocomplete="tel" placeholder="(11) 90000-0000" required aria-describedby="telefone-erro">
-      <p class="field-error" id="telefone-erro"></p>
-    </div>
+      <div class="field">
+        <label for="telefone">Telefone com DDD</label>
+        <input id="telefone" name="telefone" type="tel" inputmode="tel" autocomplete="tel" placeholder="(11) 90000-0000"
+          required aria-describedby="telefone-erro">
+        <p class="field-error" id="telefone-erro"></p>
+      </div>
 
-    <div class="field">
-      <label for="mensagem">Mensagem</label>
-      <textarea id="mensagem" name="mensagem" rows="4" maxlength="500" required aria-describedby="mensagem-erro"></textarea>
-      <p class="field-error" id="mensagem-erro"></p>
-    </div>
+      <div class="field">
+        <label for="mensagem">Mensagem</label>
+        <textarea id="mensagem" name="mensagem" rows="4" maxlength="500" required
+          aria-describedby="mensagem-erro"></textarea>
+        <p class="field-error" id="mensagem-erro"></p>
+      </div>
 
-    <button class="btn btn-primary" type="submit">Enviar pelo WhatsApp</button>
-    <p class="form-status" id="form-status" role="status"></p>
-  </form>
-</section>
+      <button class="btn btn-primary" type="submit">Enviar pelo WhatsApp</button>
+      <p class="form-status" id="form-status" role="status"></p>
+    </form>
+  </section>
 
   <script src="js/navigation.js"></script>
   <script src="js/main.js"></script>

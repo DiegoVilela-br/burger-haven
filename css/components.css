@@ -141,6 +141,30 @@
     mask-image: radial-gradient(ellipse at center, #000 62%, transparent 100%);
 }
 
+/* Legenda do hambúrguer em destaque */
+.hero-caption {
+    position: absolute;
+    left: var(--spacing-6);
+    bottom: var(--spacing-8);
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    padding: var(--spacing-3) var(--spacing-4);
+    border: 1px solid var(--color-gray);
+    border-radius: var(--radius-md);
+    background: var(--color-surface);
+    box-shadow: var(--shadow-card);
+}
+
+.hero-caption strong {
+    font-size: 18px;
+}
+
+.hero-caption span {
+    color: var(--color-primary);
+    font-weight: 700;
+}
+
 .favorite {
     position: absolute;
     right: var(--spacing-6);

@@ -1,6 +1,8 @@
 // main.js — página inicial: clicar numa miniatura troca a foto principal
 const heroImage = document.getElementById('hero-image');
 const thumbs = document.querySelectorAll('.thumb');
+const heroNome = document.getElementById('hero-nome');
+const heroPreco = document.getElementById('hero-preco');
 
 thumbs.forEach((thumb) => {
   thumb.addEventListener('click', () => {
@@ -8,6 +10,8 @@ thumbs.forEach((thumb) => {
     heroImage.alt = thumb.dataset.alt;
     thumbs.forEach((t) => t.classList.remove('active'));
     thumb.classList.add('active');
+    heroNome.textContent = thumb.dataset.nome;
+    heroPreco.textContent = thumb.dataset.preco;
   });
 });
 
