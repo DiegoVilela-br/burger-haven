@@ -82,8 +82,13 @@
     grid-template-columns: repeat(3, 1fr);
   }
 
-
   .cart-bar {
-    display: none;
-  }
+  display: none;
 }
+
+.whatsapp-flutuante--cardapio {
+  bottom: var(--spacing-4);
+}
+}
+
+

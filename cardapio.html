@@ -7,11 +7,12 @@
   <meta name="description" content="Monte seu pedido e envie direto pelo WhatsApp.">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#08090E">
-<link rel="icon" type="image/jpeg" href="assets/images/favicon.jpg">
+  <link rel="icon" type="image/jpeg" href="assets/images/favicon.jpg">
 
- <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bungee&family=Oswald:wght@600&family=Poppins:wght@400;500;600&display=swap">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Bungee&family=Oswald:wght@600&family=Poppins:wght@400;500;600&display=swap">
 
   <link rel="stylesheet" href="css/variables.css">
   <link rel="stylesheet" href="css/reset.css">
@@ -23,7 +24,8 @@
 <body>
   <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
   <header class="navbar">
-    <a class="logo" href="index.html" aria-label="Burger Haven — página inicial"><img src="assets/images/logo.jpg" alt="Burger Haven" width="256" height="256"></a>
+    <a class="logo" href="index.html" aria-label="Burger Haven — página inicial"><img src="assets/images/logo.jpg"
+        alt="Burger Haven" width="256" height="256"></a>
     <nav aria-label="Principal">
       <ul class="nav-links" id="nav-links">
         <li><a href="index.html">Início</a></li>
@@ -33,8 +35,9 @@
       </ul>
     </nav>
     <div class="navbar-actions">
-      <a class="icon-btn" href="#pedido" aria-label="Ver seu pedido"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"
-          stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <a class="icon-btn" href="#pedido" aria-label="Ver seu pedido"><svg width="20" height="20" viewBox="0 0 24 24"
+          fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+          aria-hidden="true">
           <circle cx="9" cy="20" r="1.5" />
           <circle cx="18" cy="20" r="1.5" />
           <path d="M2 3h3l2.7 12.4a1 1 0 0 0 1 .8h8.6a1 1 0 0 0 1-.8L20 7H6" />
@@ -47,7 +50,7 @@
         </svg></button>
     </div>
   </header>
-  
+
   <main class="container menu-page" id="conteudo">
     <h1>Nosso Cardápio</h1>
     <p>Escolha seus itens e envie o pedido direto pelo WhatsApp.</p>
@@ -67,25 +70,35 @@
     </div>
   </main>
 
+  <a class="whatsapp-flutuante whatsapp-flutuante--cardapio"
+    href="https://wa.me/?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Burger%20Haven%20e%20quero%20fazer%20um%20pedido."
+    target="_blank" rel="noopener" aria-label="Falar com a Burger Haven no WhatsApp">
+    <svg viewBox="0 0 448 512" width="28" height="28" fill="currentColor" aria-hidden="true">
+      <path
+        d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z" />
+    </svg>
+  </a>
+
   <footer class="site-footer">
-  <div class="footer-inner container">
-    <p class="footer-brand">Burger Haven</p>
-    <nav class="footer-nav" aria-label="Rodapé">
-      <a href="cardapio.html">Cardápio</a>
-      <a href="index.html#localizacao">Localização</a>
-      <a href="index.html#contato">Contato</a>
-    </nav>
-    <p>Rua das Palmeiras, 123 — Centro, São Paulo, SP · Todos os dias a partir das 18h</p>
-    <p class="footer-note">© 2026 Burger Haven · Site de demonstração</p>
-  </div>
-</footer>
+    <div class="footer-inner container">
+      <p class="footer-brand">Burger Haven</p>
+      <nav class="footer-nav" aria-label="Rodapé">
+        <a href="cardapio.html">Cardápio</a>
+        <a href="index.html#localizacao">Localização</a>
+        <a href="index.html#contato">Contato</a>
+      </nav>
+      <p>Rua das Palmeiras, 123 — Centro, São Paulo, SP · Todos os dias a partir das 18h</p>
+      <p class="footer-note">© 2026 Burger Haven · Site de demonstração</p>
+    </div>
+  </footer>
 
   <a class="cart-bar" id="cart-bar" href="#pedido" hidden>
-  <span id="cart-bar-count">0 itens</span>
-  <span>Ver pedido</span>
-  <strong id="cart-bar-total">R$ 0,00</strong>
-</a>
+    <span id="cart-bar-count">0 itens</span>
+    <span>Ver pedido</span>
+    <strong id="cart-bar-total">R$ 0,00</strong>
+  </a>
   <script src="js/navigation.js"></script>
   <script src="js/products.js"></script>
 </body>
+
 </html>

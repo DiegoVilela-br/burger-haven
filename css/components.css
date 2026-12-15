@@ -672,3 +672,24 @@
 .footer-note {
     font-size: 14px;
 }
+
+/* ---------- Botão flutuante de WhatsApp ---------- */
+.whatsapp-flutuante {
+    position: fixed;
+    right: var(--spacing-4);
+    bottom: var(--spacing-4);
+    z-index: 30;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 56px;
+    height: 56px;
+    border-radius: var(--radius-full);
+    background: #25D366;
+    color: var(--color-white);
+    box-shadow: var(--shadow-card);
+}
+
+.whatsapp-flutuante--cardapio {
+    bottom: 88px;
+}
