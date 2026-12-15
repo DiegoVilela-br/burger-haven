@@ -693,3 +693,15 @@
 .whatsapp-flutuante--cardapio {
     bottom: 88px;
 }
+
+/* ---------- Compartilhar ---------- */
+.compartilhar {
+    margin-top: var(--spacing-4);
+    cursor: pointer;
+}
+
+.compartilhar-status {
+    min-height: 24px;
+    color: var(--color-success);
+    font-weight: 600;
+}
