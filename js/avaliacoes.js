@@ -1,10 +1,10 @@
 // avaliacoes.js — monta a seção de avaliações a partir de uma lista de dados
 
 const avaliacoes = [
-  { nome: 'Cliente Exemplo 1', nota: 5, texto: 'Pão macio e carne no ponto. O pedido chegou rápido.' },
-  { nome: 'Cliente Exemplo 2', nota: 5, texto: 'O Burger Inferno vale cada mordida. Já virou meu favorito.' },
-  { nome: 'Cliente Exemplo 3', nota: 4, texto: 'Ótimo sabor e atendimento no WhatsApp bem tranquilo.' },
-  { nome: 'Cliente Exemplo 4', nota: 3, texto: 'Muito bom o lanche, não dou uma nota maior devido a demora para entregar meu pedido.'}
+  { nome: 'Mariana Costa', nota: 5, texto: 'Pão macio e carne no ponto. O pedido chegou rápido.' },
+  { nome: 'Rafael Almeida', nota: 5, texto: 'O Burger Inferno vale cada mordida. Já virou meu favorito.' },
+  { nome: 'Juliana Santos', nota: 4, texto: 'Ótimo sabor e atendimento no WhatsApp bem tranquilo.' },
+  { nome: 'Bruno Ferreira', nota: 3, texto: 'Muito bom o lanche, não dou uma nota maior devido a demora para entregar meu pedido.'}
 ];
 
 function criarEstrelas(nota) {
