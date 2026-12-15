@@ -496,6 +496,24 @@
     background: var(--color-error);
 }
 
+/* ---------- Mapa ---------- */
+.mapa {
+    margin-top: var(--spacing-6);
+}
+
+.mapa iframe {
+    display: block;
+    width: 100%;
+    height: 320px;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+}
+
+.mapa-rota {
+    display: inline-flex;
+    margin-top: var(--spacing-4);
+}
+
 /* ---------- Avaliações ---------- */
 .reviews-summary {
     margin-top: var(--spacing-3);
