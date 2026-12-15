@@ -76,11 +76,12 @@
 
   .cart {
     flex: 0 0 340px;
-
-    .reviews-grid {
-      grid-template-columns: repeat(3, 1fr);
-    }
   }
+
+  .reviews-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
 
   .cart-bar {
     display: none;
