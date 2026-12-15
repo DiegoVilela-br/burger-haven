@@ -386,6 +386,26 @@
     color: var(--color-primary);
 }
 
+/* Barra fixa do carrinho (celular) */
+.cart-bar {
+    position: fixed;
+    left: var(--spacing-4);
+    right: var(--spacing-4);
+    bottom: var(--spacing-4);
+    z-index: 20;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--spacing-3);
+    min-height: 56px;
+    padding: var(--spacing-3) var(--spacing-5);
+    border-radius: var(--radius-lg);
+    background: var(--color-button);
+    color: var(--color-white);
+    font-weight: 600;
+    box-shadow: var(--shadow-card);
+}
+
 [hidden] {
     display: none !important;
 }
