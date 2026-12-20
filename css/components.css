@@ -705,3 +705,18 @@
     color: var(--color-success);
     font-weight: 600;
 }
+
+/* Instagram no rodapé */
+.instagram {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 14px;
+    font: inherit;
+    font-weight: bold;
+    color: var(--color-primary);
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+.instagram:hover { color: var(--color-text); }

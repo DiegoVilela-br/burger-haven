@@ -22,3 +22,8 @@ botaoCompartilhar.addEventListener('click', async () => {
     setTimeout(() => { statusCompartilhar.textContent = ''; }, 3000);
   }
 });
+
+// Instagram (demonstração, sem perfil real)
+document.getElementById('instagram')?.addEventListener('click', () => {
+    alert('Demonstração — num site real, este botão abriria o Instagram da hamburgueria.');
+});
