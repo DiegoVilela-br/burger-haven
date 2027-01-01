@@ -12,8 +12,23 @@ const produtos = [
   { id: 'duplo', categoria: 'Burgers', nome: 'Duplo Bacon', descricao: 'Dois blends de 160g, cheddar em dobro e bacon crocante.', preco: 4490, imagem: 'assets/images/burger-duplo-thumb.jpg', alt: 'Hambúrguer duplo com cheddar e bacon ao lado de tomates' },
   { id: 'batata', categoria: 'Acompanhamentos', nome: 'Batata Frita', descricao: 'Porção crocante com sal e páprica.', preco: 1890, imagem: 'assets/images/batata-frita-thumb.jpg', alt: 'Porção de batatas fritas douradas com páprica em cestinha preta' },
   { id: 'refri', categoria: 'Bebidas', nome: 'Refrigerante Lata', descricao: '350 ml, gelado.', preco: 700, imagem: 'assets/images/refrigerante-lata-thumb.jpg', alt: 'Lata de refrigerante gelada com gotas de condensação ao lado de copo com gelo' },
+  { id: 'smash', categoria: 'Burgers', nome: 'Smash da Casa', descricao: 'Dois smash de 90g prensados na chapa, cheddar e molho da casa.', preco: 2890, imagem: '', alt: '' },
+  { id: 'frango', categoria: 'Burgers', nome: 'Frango Crocante', descricao: 'Filé de frango empanado, alface, tomate e maionese temperada.', preco: 3190, imagem: '', alt: '' },
+  { id: 'veggie', categoria: 'Burgers', nome: 'Veggie Haven', descricao: 'Hambúrguer de grão-de-bico, queijo, alface, tomate e molho da casa.', preco: 2990, imagem: '', alt: '' },
+  { id: 'batata-cheddar', categoria: 'Acompanhamentos', nome: 'Batata Cheddar e Bacon', descricao: 'Batata frita coberta com cheddar cremoso e bacon crocante.', preco: 2490, imagem: 'assets/images/batata-frita-thumb.jpg', alt: 'Batata frita com cheddar e bacon' },
+  { id: 'onion', categoria: 'Acompanhamentos', nome: 'Onion Rings', descricao: 'Anéis de cebola empanados, crocantes, com molho da casa.', preco: 1990, imagem: '', alt: '' },
+  { id: 'nuggets', categoria: 'Acompanhamentos', nome: 'Nuggets da Casa', descricao: '10 unidades crocantes com molho à escolha.', preco: 2190, imagem: '', alt: '' },
+  { id: 'mandioca', categoria: 'Acompanhamentos', nome: 'Mandioca Frita', descricao: 'Porção dourada e macia por dentro, com sal e páprica.', preco: 1890, imagem: '', alt: '' },
+  { id: 'suco', categoria: 'Bebidas', nome: 'Suco Natural', descricao: 'Laranja ou maracujá, 400 ml, feito na hora.', preco: 990, imagem: '', alt: '' },
+  { id: 'milkshake', categoria: 'Bebidas', nome: 'Milkshake', descricao: 'Chocolate, morango ou baunilha, 400 ml bem cremoso.', preco: 1890, imagem: '', alt: '' },
+  { id: 'cha', categoria: 'Bebidas', nome: 'Chá Gelado', descricao: 'Limão ou pêssego, 400 ml gelado.', preco: 890, imagem: '', alt: '' },
+  { id: 'agua', categoria: 'Bebidas', nome: 'Água Mineral', descricao: '500 ml, com ou sem gás.', preco: 400, imagem: '', alt: '' },
+  { id: 'combo-haven', categoria: 'Combos', nome: 'Combo Haven', descricao: 'Burger Haven + batata frita + refrigerante lata. Economize no conjunto!', preco: 5290, imagem: 'assets/images/burger-haven-thumb.jpg', alt: 'Combo com hambúrguer, batata e refrigerante' },
+  { id: 'combo-duplo', categoria: 'Combos', nome: 'Combo Duplo Bacon', descricao: 'Duplo Bacon + batata cheddar e bacon + refrigerante lata.', preco: 6490, imagem: 'assets/images/burger-duplo-thumb.jpg', alt: 'Combo duplo bacon com batata e refrigerante' },
+  { id: 'combo-casal', categoria: 'Combos', nome: 'Combo Casal', descricao: '2 burgers à escolha + 2 batatas fritas + 2 refrigerantes lata.', preco: 8990, imagem: 'assets/images/burger-classico-thumb.jpg', alt: 'Combo para casal com dois hambúrgueres' },
+  { id: 'combo-familia', categoria: 'Combos', nome: 'Combo Família', descricao: '4 burgers + 2 porções grandes de batata + refrigerante 2 litros.', preco: 12990, imagem: 'assets/images/burger-inferno-thumb.jpg', alt: 'Combo família com hambúrgueres e acompanhamentos' },
 ];
-const categorias = ['Todos', 'Burgers', 'Acompanhamentos', 'Bebidas'];
+const categorias = ['Todos', 'Combos', 'Burgers', 'Acompanhamentos', 'Bebidas'];
 
 // Estado da página: o que está selecionado agora
 let categoriaAtual = 'Todos';
