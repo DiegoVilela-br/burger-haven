@@ -1,18 +1,25 @@
-/* Burger Haven — camada premium (não altera cardápio/pedido) */
-:root{--premium-fire:#e4571d;--premium-gold:#f5b921}
-::selection{background:var(--premium-fire);color:#fff}
+/* Burger Haven — redesign premium v2 (lógica intacta) */
+:root{--color-primary:#ff7a1a;--color-primary-hover:#ff8f3d;--color-button:#d95d08;--color-button-hover:#f06f14;--color-bg:#0b0605;--color-bg-secondary:#160c08;--color-surface:#211209;--color-border:#3d2110;--color-yellow:#ffc233;--color-focus:#ffc233}
+::selection{background:#ff7a1a;color:#fff}
 html{scroll-behavior:smooth}
-body{letter-spacing:.01em}
-.navbar{backdrop-filter:blur(14px);box-shadow:0 10px 34px rgba(40,12,0,.22)}
-.logo{letter-spacing:.05em}
-.hero h1{letter-spacing:-.025em;line-height:1.04;text-wrap:balance}
-.hero-description{font-size:1.08em}
-h2{letter-spacing:-.018em;text-wrap:balance}
-.info-card,.reviews-grid>*{border-radius:22px;box-shadow:0 18px 44px rgba(40,12,0,.18);transition:transform .25s ease,box-shadow .25s ease}
-.info-card:hover{transform:translateY(-5px);box-shadow:0 26px 56px rgba(40,12,0,.26)}
-.btn{border-radius:999px;font-weight:850;box-shadow:0 12px 28px rgba(40,12,0,.24);transition:transform .2s ease,box-shadow .2s ease}
-.btn:hover{transform:translateY(-2px)}
-.badge{background:linear-gradient(90deg,var(--premium-fire),var(--premium-gold));color:#2b1200;font-weight:900}
-.whatsapp-flutuante{box-shadow:0 16px 38px rgba(0,0,0,.36)}
-a:focus-visible,button:focus-visible{outline:3px solid var(--premium-gold);outline-offset:3px}
+body{background:radial-gradient(900px 500px at 88% -5%,rgba(255,122,26,.28),transparent 60%),radial-gradient(720px 440px at -10% 24%,rgba(255,194,51,.14),transparent 55%),#0b0605}
+.navbar{position:sticky;top:0;z-index:50;background:rgba(11,6,5,.84);backdrop-filter:blur(16px);box-shadow:0 14px 42px rgba(0,0,0,.5)}
+.logo{font-size:1.35rem;letter-spacing:.04em}
+.hero{padding-top:56px;padding-bottom:56px}
+.hero h1{font-size:clamp(2.7rem,8vw,5rem);line-height:1.02;letter-spacing:-.01em;text-wrap:balance;text-shadow:0 18px 50px rgba(255,122,26,.28)}
+.hero-description{font-size:1.14rem;max-width:600px}
+.hero-visual img,.hero img{border-radius:28px;box-shadow:0 34px 80px rgba(0,0,0,.58);outline:1px solid rgba(255,194,51,.35)}
+h2{font-size:clamp(2rem,5vw,3rem);letter-spacing:-.01em}
+.info-grid,.reviews-grid{gap:22px}
+.info-card,.reviews-grid>*{background:linear-gradient(180deg,rgba(255,122,26,.12),rgba(255,255,255,.02));border:1px solid var(--color-border);border-top:3px solid #ff7a1a;border-radius:26px;padding:30px;box-shadow:0 24px 56px rgba(0,0,0,.46);transition:transform .25s ease,box-shadow .25s ease}
+.info-card:hover{transform:translateY(-7px);box-shadow:0 34px 72px rgba(0,0,0,.58)}
+.btn{border-radius:999px;padding:16px 32px;font-weight:900;box-shadow:0 16px 38px rgba(255,122,26,.32);transition:transform .2s ease}
+.btn:hover{transform:translateY(-3px)}
+.btn-primary{background:linear-gradient(135deg,#ff8f3d,#e05e08)}
+.badge{background:linear-gradient(90deg,#ff7a1a,#ffc233);color:#2b1200;font-weight:900;border-radius:999px;padding:8px 16px}
+img{border-radius:22px}
+.whatsapp-flutuante{box-shadow:0 18px 42px rgba(0,0,0,.52);transform:scale(1.06)}
+.site-footer{padding-bottom:110px}
+a:focus-visible,button:focus-visible{outline:3px solid #ffc233;outline-offset:3px}
+@media(max-width:640px){.hero{padding-top:36px}.btn{width:100%;justify-content:center}}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
