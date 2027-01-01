@@ -1,0 +1,18 @@
+/* Burger Haven — camada premium (não altera cardápio/pedido) */
+:root{--premium-fire:#e4571d;--premium-gold:#f5b921}
+::selection{background:var(--premium-fire);color:#fff}
+html{scroll-behavior:smooth}
+body{letter-spacing:.01em}
+.navbar{backdrop-filter:blur(14px);box-shadow:0 10px 34px rgba(40,12,0,.22)}
+.logo{letter-spacing:.05em}
+.hero h1{letter-spacing:-.025em;line-height:1.04;text-wrap:balance}
+.hero-description{font-size:1.08em}
+h2{letter-spacing:-.018em;text-wrap:balance}
+.info-card,.reviews-grid>*{border-radius:22px;box-shadow:0 18px 44px rgba(40,12,0,.18);transition:transform .25s ease,box-shadow .25s ease}
+.info-card:hover{transform:translateY(-5px);box-shadow:0 26px 56px rgba(40,12,0,.26)}
+.btn{border-radius:999px;font-weight:850;box-shadow:0 12px 28px rgba(40,12,0,.24);transition:transform .2s ease,box-shadow .2s ease}
+.btn:hover{transform:translateY(-2px)}
+.badge{background:linear-gradient(90deg,var(--premium-fire),var(--premium-gold));color:#2b1200;font-weight:900}
+.whatsapp-flutuante{box-shadow:0 16px 38px rgba(0,0,0,.36)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--premium-gold);outline-offset:3px}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
